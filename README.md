@@ -1,16 +1,49 @@
-## Hi there 👋
 
-<!--
-**Vishal-star24/Vishal-star24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Featured Projects
 
-Here are some ideas to get you started:
+<table>
+<tr>
+<td width="50%">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧠 Sentry AI
+
+AI-powered facial and behavioural analysis project.
+
+**Tech:** Python, OpenCV, Deep Learning
+
+</td>
+<td width="50%">
+
+### 🩻 Medical Image Analysis
+
+AI-based disease detection from medical images such as MRI scans and X-rays using image preprocessing and classification.
+
+**Tech:** Python, OpenCV, Deep Learning
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 📊 Paid Ads Analytics
+
+Campaign performance analysis and business insights using data analytics.
+
+**Tech:** Python, Pandas, Excel
+
+</td>
+<td width="50%">
+
+### 🌐 Personal Portfolio
+
+Responsive personal website showcasing my skills and projects.
+
+**Tech:** React, TypeScript
+
+</td>
+</tr>
+</table>
+
+### 🧩 Other Projects
+
+- DSA-JavaScript — Data Structures and Algorithms practice.
